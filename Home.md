@@ -1,5 +1,6 @@
 Welcome to the weather-app wiki!
 The weather app can be used to look up weather from any city, there is a dark/light mode toggle, and you can search by pressing enter.
+made with react node.js and vite.
 
 <img width="1372" height="704" alt="image" src="https://github.com/user-attachments/assets/1226aa79-cdd6-4fcd-9a67-013855750163" />
 this is the weather app in dark mode.
